@@ -1,0 +1,13 @@
+*.gif
+*.mp4
+*.png
+*.pth
+*.avi
+logs
+*.pyc
+*.npy
+*.npz
+*.json*
+*.tar.*
+runs/
+__pycache__/
